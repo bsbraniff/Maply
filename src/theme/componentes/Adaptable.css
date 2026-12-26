@@ -1,0 +1,55 @@
+
+@media (min-width: 700px) {
+  .page-shell {
+    padding: 30px 28px 45px;
+  }
+
+  .hero-panel {
+    padding: 32px 34px;
+    min-height: 255px;
+  }
+
+  .hero-panel h1 {
+    font-size: 36px;
+  }
+
+  .stats-grid {
+    gap: 14px;
+  }
+
+  .stat-card {
+    padding: 17px;
+  }
+
+  .report-card-media {
+    width: 125px;
+    min-width: 125px;
+  }
+}
+
+@media (max-width: 360px) {
+  .page-shell {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .hero-panel h1 {
+    font-size: 26px;
+  }
+
+  .stat-card {
+    padding: 10px 8px;
+  }
+
+  .stat-card strong {
+    font-size: 21px;
+  }
+
+  .two-fields {
+    grid-template-columns: 1fr;
+  }
+}
+ .report-card-media {
+  width: 125px;
+  min-width: 125px;
+}

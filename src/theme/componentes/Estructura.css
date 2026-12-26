@@ -1,0 +1,28 @@
+
+.page-shell {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 22px 18px 35px;
+}
+
+.page-title {
+  font: 800 27px 'Manrope', sans-serif;
+  letter-spacing: -1px;
+  color: var(--app-ink);
+  margin: 7px 0 5px;
+}
+
+.page-subtitle {
+  font-size: 12px;
+  line-height: 1.55;
+  color: #8794a5;
+  margin: 0 0 19px;
+}
+
+.eyebrow {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 1.4px;
+  font-weight: 800;
+  color: #91a0b2;
+}

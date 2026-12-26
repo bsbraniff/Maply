@@ -1,0 +1,216 @@
+
+/* =========================================
+   PÁGINA DE REPORTES - MAPLY
+========================================= */
+
+.reportes-page {
+  padding-top: 8px;
+  padding-bottom: 35px;
+}
+
+/* Encabezado */
+
+.reports-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 19px;
+}
+
+.reports-header > div {
+  min-width: 0;
+  flex: 1;
+}
+
+.reports-header .page-title {
+  margin-bottom: 5px;
+}
+
+.reports-header .page-subtitle {
+  max-width: 290px;
+  line-height: 1.6;
+}
+
+ion-button.reports-refresh {
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+  margin: 0;
+  --background: #e7f8f4;
+  --background-hover: #d9f3ec;
+  --background-activated: #d9f3ec;
+  --color: #13a995;
+  --border-radius: 13px;
+  --padding-start: 0;
+  --padding-end: 0;
+}
+
+ion-button.reports-refresh::part(native) {
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+}
+
+ion-button.reports-refresh ion-icon {
+  font-size: 20px;
+}
+
+/* Búsqueda */
+
+.reports-search-container {
+  width: 100%;
+  margin-bottom: 13px;
+}
+
+.custom-search {
+  width: 100%;
+  min-height: 49px;
+  --background: #ffffff;
+  --border-radius: 13px;
+  --box-shadow: 0 3px 13px rgba(28, 48, 75, .045);
+  --placeholder-color: #9aa6b4;
+  --icon-color: #8997a8;
+  --color: #34445a;
+  padding: 0;
+  margin: 0;
+}
+
+.custom-search::part(container) {
+  min-height: 49px;
+  border: 1px solid #edf1f5;
+  border-radius: 13px;
+}
+
+/* Filtros */
+
+.reports-filter-container {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.filter-segment {
+  width: 100%;
+  background: #edf2f6;
+  border-radius: 12px;
+  padding: 4px;
+  margin: 0;
+}
+
+.filter-segment ion-segment-button {
+  --indicator-color: #ffffff;
+  --indicator-box-shadow: 0 2px 5px rgba(28, 48, 75, .07);
+  --color: #8290a2;
+  --color-checked: #13a995;
+  --border-radius: 9px;
+
+  min-height: 37px;
+  min-width: max-content;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: none;
+}
+
+.filter-segment ion-label {
+  margin: 0;
+}
+
+/* Encabezado del listado */
+
+.reports-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 2px 13px;
+}
+
+.reports-list-header h3 {
+  margin: 0;
+  color: #26364b;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.reports-list-header p {
+  margin: 4px 0 0;
+  color: #98a5b3;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* Tarjetas */
+
+.reports-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.report-list-item {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Estado vacío */
+
+.empty-state {
+  width: 100%;
+  margin-top: 10px;
+  padding: 30px 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #edf1f5;
+  border-radius: 17px;
+}
+
+.empty-state-icon {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 17px;
+  background: #e9f8f5;
+  color: #13a995;
+  font-size: 25px;
+}
+
+.empty-state h3 {
+  margin: 0;
+  color: #26364b;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.empty-state p {
+  max-width: 245px;
+  margin: 8px 0 0;
+  color: #8997a7;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Pantallas pequeñas */
+
+@media (max-width: 360px) {
+  .reports-header {
+    gap: 6px;
+  }
+
+  .reports-header .page-subtitle {
+    font-size: 11px;
+  }
+
+  .filter-segment ion-segment-button {
+    font-size: 9px;
+    padding-inline: 5px;
+  }
+}

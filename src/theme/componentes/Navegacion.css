@@ -1,0 +1,112 @@
+
+/* Barra flotante */
+ion-tab-bar[slot="bottom"] {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+
+  width: auto;
+  height: 72px;
+  padding: 7px 9px;
+
+  display: flex;
+  align-items: center;
+
+  background: #ffffff;
+  border: 1px solid #e8edf3;
+  border-radius: 22px;
+
+  box-shadow: 0 8px 28px rgba(25, 42, 67, 0.12);
+  overflow: hidden;
+  z-index: 20;
+}
+
+/* Cada acceso */
+ion-tab-bar ion-tab-button {
+  flex: 1;
+  min-width: 0;
+
+  --background: transparent;
+  --background-focused: #e8f8f5;
+  --color: #8290a3;
+  --color-selected: #10a995;
+  --ripple-color: transparent;
+
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* Iconos */
+ion-tab-bar ion-tab-button ion-icon {
+  font-size: 22px;
+  margin-bottom: 4px;
+  color: #8290a3;
+}
+
+/* Textos */
+ion-tab-bar ion-tab-button ion-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #8290a3;
+  margin-top: 2px;
+}
+
+/* Acceso seleccionado */
+ion-tab-bar ion-tab-button.tab-selected {
+  --background: #e8f8f5;
+  --color: #10a995;
+  border-radius: 14px;
+}
+
+ion-tab-bar ion-tab-button.tab-selected ion-icon,
+ion-tab-bar ion-tab-button.tab-selected ion-label {
+  color: #10a995;
+}
+
+/* Botón Nuevo */
+ion-tab-bar ion-tab-button[tab="nuevo"] ion-icon {
+  font-size: 25px;
+  color: #16b8a6;
+}
+
+/* Evitar subrayados */
+ion-tab-bar a,
+ion-tab-bar a:hover,
+ion-tab-bar a:focus {
+  text-decoration: none !important;
+}
+
+
+/* Alinear icono y texto de cada opción */
+ion-tab-bar ion-tab-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  --padding-start: 0;
+  --padding-end: 0;
+}
+
+/* Centrar iconos */
+ion-tab-bar ion-tab-button ion-icon {
+  display: block;
+  margin: 0 auto 4px;
+  padding: 0;
+}
+
+/* Centrar nombres */
+ion-tab-bar ion-tab-button ion-label {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  text-align: center;
+  line-height: 14px;
+  white-space: nowrap;
+}

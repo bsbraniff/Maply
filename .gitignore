@@ -1,0 +1,14 @@
+
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.idea/
+.vscode/
+android/.gradle/
+android/local.properties
+android/app/build/

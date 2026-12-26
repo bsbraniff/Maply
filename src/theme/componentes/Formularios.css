@@ -1,0 +1,630 @@
+
+/* =========================================
+   ESTRUCTURA GENERAL DEL FORMULARIO
+========================================= */
+
+.form-shell {
+  padding-bottom: 40px;
+}
+
+.form-section {
+  position: relative;
+  overflow: visible;
+  background: #ffffff;
+  border: 1px solid #edf1f6;
+  border-radius: 17px;
+  padding: 15px;
+  margin: 15px 0;
+  box-shadow: 0 4px 15px rgba(28, 48, 75, 0.025);
+}
+
+.form-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.form-section-title > span {
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: #e9f8f5;
+  color: #15a895;
+  display: grid;
+  place-items: center;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.form-section-title h3,
+.form-section > h3 {
+  font: 800 14px 'Manrope', sans-serif;
+  color: var(--app-ink);
+  margin: 0;
+}
+
+.form-section-title p {
+  font-size: 10px;
+  color: #9aa5b3;
+  margin: 3px 0 0;
+}
+
+/* =========================================
+   CAMPOS DE TEXTO
+========================================= */
+
+.form-item {
+  --background: #f7f9fc;
+  --border-radius: 10px;
+  --padding-start: 11px;
+  --inner-padding-end: 10px;
+  --min-height: 59px;
+
+  width: 100%;
+  max-width: 100%;
+  margin: 9px 0;
+  border-radius: 10px;
+  border: 1px solid #edf1f5;
+  box-sizing: border-box;
+}
+
+.form-item ion-label {
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  color: #69798d !important;
+  margin-bottom: 4px !important;
+}
+
+.form-item ion-label b {
+  color: #e77d5b;
+}
+
+.form-item ion-input,
+.form-item ion-textarea,
+.form-item ion-select {
+  font-size: 12px;
+  color: var(--app-ink);
+}
+
+/* Título y descripción a ancho completo */
+
+.form-section .form-item-full {
+  width: 100%;
+  max-width: 100%;
+  --background: #f7f9fc;
+  --inner-padding-end: 12px;
+  --padding-start: 12px;
+  --min-height: 70px;
+
+  margin: 10px 0;
+  border: 1px solid #edf1f5;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.form-section .form-item-full::part(native) {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  padding: 10px 12px;
+}
+
+.form-section .form-item-full ion-label {
+  width: 100%;
+  margin-bottom: 8px !important;
+}
+
+.form-section .form-item-full ion-input,
+.form-section .form-item-full ion-textarea {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+  flex: 1 1 100%;
+  --padding-start: 0;
+  --padding-end: 0;
+}
+
+.form-section .form-item-full ion-input::part(native),
+.form-section .form-item-full ion-textarea::part(native) {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.form-section .form-item-full ion-textarea {
+  min-height: 105px;
+  --padding-top: 5px;
+  --padding-bottom: 5px;
+}
+
+/* =========================================
+   CATEGORÍA Y PRIORIDAD
+========================================= */
+
+.two-fields {
+  position: relative;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.custom-select {
+  position: relative;
+  z-index: 5;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 9px 0;
+}
+
+.custom-select:has(.custom-select-options) {
+  z-index: 200;
+}
+
+.custom-select > label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #69798d;
+}
+
+.custom-select-trigger {
+  appearance: none;
+  -webkit-appearance: none;
+
+  width: 100%;
+  min-height: 58px;
+  padding: 0 11px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+
+  border: 1px solid #edf1f5;
+  border-radius: 10px;
+  background: #f7f9fc;
+  color: #34445a;
+
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+}
+
+.custom-select-trigger ion-icon {
+  color: #13a995;
+  font-size: 17px;
+  flex-shrink: 0;
+}
+
+.custom-select-trigger:focus,
+.custom-select-trigger:active,
+.custom-select-trigger.select-open {
+  border-color: #16b8a6;
+  outline: none;
+}
+
+/* Menú desplegable */
+
+.custom-select-options {
+  position: absolute;
+  top: calc(100% + 7px);
+  left: 0;
+  right: 0;
+  width: 100%;
+  min-width: 0;
+  padding: 6px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+
+  background: #ffffff;
+  border: 1px solid #e5eeef;
+  border-radius: 13px;
+  box-shadow: 0 12px 28px rgba(28, 48, 75, 0.14);
+
+  z-index: 300;
+  box-sizing: border-box;
+}
+
+/* Opciones del menú */
+
+.custom-select-options button {
+  appearance: none;
+  -webkit-appearance: none;
+
+  width: 100%;
+  min-height: 42px;
+  margin: 0;
+  padding: 10px 11px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  border: none;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #34445a;
+
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.custom-select-options button:hover,
+.custom-select-options button.option-selected {
+  background: #e9f8f5;
+  color: #13a995;
+}
+
+.custom-select-options button ion-icon {
+  flex-shrink: 0;
+  color: #13a995;
+  font-size: 17px;
+}
+
+.custom-select-options button:focus,
+.custom-select-options button:active {
+  outline: none;
+  box-shadow: none;
+}
+
+/* =========================================
+   EVIDENCIA FOTOGRÁFICA - MAPLY
+========================================= */
+
+.photo-upload-card {
+  width: 100%;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #f8fbfc;
+  border: 1.5px dashed #c9dce0;
+  border-radius: 16px;
+}
+
+.photo-upload-icon {
+  width: 58px;
+  height: 58px;
+  margin-bottom: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e5f7f3;
+  color: #13ad9b;
+  border-radius: 18px;
+  font-size: 27px;
+}
+
+.photo-upload-card h4 {
+  margin: 0;
+  color: #26364b;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.photo-upload-card p {
+  max-width: 245px;
+  margin: 8px 0 18px;
+  color: #8997a7;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Botones fotográficos */
+
+.form-section .photo-upload-card button.photo-action-button,
+.form-section .photo-upload-card button.photo-gallery-button {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  min-height: 46px;
+  margin: 0;
+  padding: 10px 14px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border-radius: 12px;
+  outline: none;
+  text-decoration: none;
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.form-section .photo-upload-card button.photo-action-button {
+  color: #ffffff;
+  background: #16b8a6;
+  border: 1px solid #16b8a6;
+  box-shadow: 0 5px 14px rgba(22, 184, 166, .18);
+}
+
+.form-section .photo-upload-card button.photo-gallery-button {
+  margin-top: 10px;
+  color: #13a995;
+  background: #ffffff;
+  border: 1px solid #dce9e9;
+  box-shadow: none;
+}
+
+.photo-upload-card button ion-icon {
+  display: block;
+  flex-shrink: 0;
+  font-size: 19px;
+  color: inherit;
+}
+
+.photo-upload-card button:focus,
+.photo-upload-card button:focus-visible,
+.photo-upload-card button:active {
+  outline: none;
+  box-shadow: none;
+}
+
+.photo-upload-card button.photo-action-button:focus-visible {
+  box-shadow: 0 0 0 3px rgba(22, 184, 166, .18);
+}
+
+.photo-upload-card > small {
+  margin-top: 15px;
+  color: #9aa6b4;
+  font-size: 9px;
+}
+
+/* Vista previa de fotografía */
+
+.photo-preview-card {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #e8eef1;
+  border-radius: 15px;
+  background: #ffffff;
+}
+
+.photo-preview-card img {
+  display: block;
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+}
+
+.photo-preview-info {
+  padding: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.photo-preview-info > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #13a995;
+}
+
+.photo-preview-info strong {
+  color: #34445a;
+  font-size: 11px;
+}
+
+.photo-preview-info button {
+  appearance: none;
+  border: none;
+  background: #fff1ed;
+  color: #d9785c;
+  padding: 8px 10px;
+  border-radius: 9px;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+/* =========================================
+   UBICACIÓN DEL INCIDENTE - MAPLY
+========================================= */
+
+.location-box {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 16px;
+  margin: 8px 0 13px;
+  box-sizing: border-box;
+  background: #f5f9fb;
+  border: 1px solid #e5eef1;
+  border-radius: 15px;
+}
+
+.location-symbol {
+  width: 43px;
+  height: 43px;
+  flex: 0 0 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #e2f7f3;
+  color: #13a995;
+  font-size: 22px;
+}
+
+.location-copy {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: 2px;
+}
+
+.location-copy strong {
+  color: #26364b;
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.location-copy small {
+  color: #8997a7;
+  font-size: 10px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.location-copy .location-address {
+  margin-top: 3px;
+  color: #13a995;
+  font-weight: 700;
+}
+
+.location-box.location-success {
+  background: #f0faf7;
+  border-color: #cceee5;
+}
+
+.location-box.location-success .location-symbol {
+  background: #d8f4eb;
+  color: #109b82;
+}
+
+/* Botón para obtener ubicación */
+
+ion-button.location-button {
+  display: block;
+  width: 100%;
+  margin: 0;
+  --background: #ffffff;
+  --background-hover: #f0faf8;
+  --background-activated: #e8f7f3;
+  --color: #13a995;
+  --border-color: #bfe5dd;
+  --border-style: solid;
+  --border-width: 1px;
+  --border-radius: 12px;
+  --box-shadow: none;
+  --min-height: 49px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+ion-button.location-button::part(native) {
+  min-height: 49px;
+  font-weight: 800;
+}
+
+/* =========================================
+   BOTÓN PRINCIPAL GUARDAR REPORTE
+========================================= */
+
+ion-button.submit-button {
+  display: block;
+  width: 100%;
+  margin: 19px 0 0;
+  --background: #16b8a6;
+  --background-hover: #12a997;
+  --background-activated: #109b8b;
+  --color: #ffffff;
+  --border-radius: 14px;
+  --box-shadow: 0 7px 17px rgba(22, 184, 166, 0.22);
+  --padding-start: 18px;
+  --padding-end: 18px;
+  --min-height: 54px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+ion-button.submit-button::part(native) {
+  width: 100%;
+  min-height: 54px;
+  padding: 0 18px;
+  border-radius: 14px;
+  background: #16b8a6;
+  color: #ffffff;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  box-shadow: 0 7px 17px rgba(22, 184, 166, 0.22);
+}
+
+ion-button.submit-button ion-icon {
+  font-size: 19px;
+}
+
+ion-button.submit-button[disabled] {
+  opacity: 0.65;
+}
+
+.privacy-note {
+  margin: 13px 5px;
+  color: #9aa6b4;
+  font-size: 10px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Pantallas pequeñas */
+
+@media (max-width: 360px) {
+  .location-box {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .location-symbol {
+    width: 39px;
+    height: 39px;
+    flex-basis: 39px;
+  }
+
+  ion-button.submit-button {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   AJUSTES PARA PANTALLAS PEQUEÑAS
+========================================= */
+
+@media (max-width: 360px) {
+  .two-fields {
+    gap: 6px;
+  }
+
+  .custom-select-trigger {
+    padding: 0 8px;
+    font-size: 11px;
+  }
+
+  .custom-select-options button {
+    padding: 10px 8px;
+    font-size: 11px;
+  }
+}

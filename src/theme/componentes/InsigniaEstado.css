@@ -1,0 +1,8 @@
+
+.status-badge {
+  font-size: 9px;
+  font-weight: 700;
+  border-radius: 6px;
+  padding: 5px 7px;
+  white-space: nowrap;
+}

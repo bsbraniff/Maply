@@ -1,0 +1,86 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--ion-background-color);
+  font-family: 'DM Sans', sans-serif;
+}
+
+ion-content {
+  --background: #f4f7fb;
+}
+
+ion-toolbar {
+  --min-height: 58px;
+}
+
+ion-title {
+  font-family: 'Manrope', sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--app-ink);
+}
+
+ion-menu {
+  --width: 285px;
+}
+
+ion-menu ion-content {
+  --background: #fff;
+}
+
+ion-menu ion-item {
+  --padding-start: 20px;
+  --min-height: 52px;
+  font-size: 14px;
+}
+
+ion-menu ion-item ion-icon {
+  color: #8190a3;
+  font-size: 19px;
+}
+
+
+/* Ventanas de selección de Maply */
+ion-alert.maply-select-alert {
+  --background: #ffffff;
+  --backdrop-opacity: 0.38;
+  --width: 90%;
+  --max-width: 340px;
+  --border-radius: 20px;
+  --box-shadow: 0 15px 45px rgba(25, 42, 67, 0.18);
+}
+
+ion-alert.maply-select-alert::part(alert-wrapper) {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+ion-alert.maply-select-alert::part(title) {
+  color: #26364b;
+  font-family: 'Manrope', sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+ion-alert.maply-select-alert::part(sub-title) {
+  color: #8997a7;
+  font-size: 12px;
+}
+
+ion-alert.maply-select-alert::part(radio-label) {
+  color: #34445a;
+  font-size: 14px;
+}
+
+ion-alert.maply-select-alert::part(radio-icon) {
+  color: #16b8a6;
+}
+
+ion-alert.maply-select-alert::part(button) {
+  color: #13a995;
+  font-weight: 800;
+}
+ 
